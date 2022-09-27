@@ -55,6 +55,12 @@ Chiang Mai Photo Hunt เป็นเกมจับผิดภาพที่�
 ![ลูกศรR (2)](https://user-images.githubusercontent.com/110962997/192488709-943506a6-3b33-4039-8e22-932f776d8dbb.png)
 
 ***
-![ดีไซน์ที่ไม่มีชื่อ (4)](https://user-images.githubusercontent.com/110962997/192489542-2b72b430-58f8-4124-8c63-a796f857a880.png)
 
+![ดีไซน์ที่ไม่มีชื่อ (5)](https://user-images.githubusercontent.com/110962997/192567696-6b31ac2d-06be-4273-89cf-f50942ac49a6.png)
+_พอเล่นเกมจบจะมีน้องหมาออกมา_
+
+***
+![ดีไซน์ที่ไม่มีชื่อ (4)](https://user-images.githubusercontent.com/110962997/192489542-2b72b430-58f8-4124-8c63-a796f857a880.png)
+_เมื่อเข้าไปดูผลคะแนนจะเป็นหน้าตาประมาณนี้_
+***
 ## MEMBERS
