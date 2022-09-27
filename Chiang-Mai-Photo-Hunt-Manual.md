@@ -15,13 +15,17 @@ Chiang Mai Photo Hunt เป็นเกมจับผิดภาพที่�
 **ICON**
  * Result
 
-![A8A6BEE5-B83B-486B-A40B-7277DCF98C74](https://user-images.githubusercontent.com/110962997/192284872-abb9e014-603a-4240-a397-db948211c220.jpeg)
+
+<img width="150" alt="555" src="https://user-images.githubusercontent.com/110962997/192562712-d452f3ee-35cf-487d-b05d-62b003cac77a.png">
+
+
 
 `เขียนอธิบายปุ่ม`
 
  * Start
 
-![90359801-8E2A-4ABA-9B35-60C9E741D928](https://user-images.githubusercontent.com/110962997/192485607-20ff19a5-3820-4f12-baa8-54e6b8c322c9.png)
+
+![222](https://user-images.githubusercontent.com/110962997/192562450-c67cc25f-fac0-428d-8c75-c37e836f16cf.png)
 
 
 `เขียนอธิบายปุ่ม`
