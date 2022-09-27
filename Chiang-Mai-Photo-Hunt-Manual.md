@@ -6,7 +6,7 @@ Chiang Mai Photo Hunt เป็นเกมจับผิดภาพที่�
 
 ## How to play?
 `อธิบายหน้าต่างเกม+ไอคอน`
-จะเล่นเกมให้กดเข้าลิ้งค์นี้[game scratch](https://scratch.mit.edu/projects/734753007)เมื่อเข้าไปที่เกมแล้วจะโผล่ไปที่หน้าHome ของเกมดังนี้
+สามารถเล่นเกมได้โดยคลิก[Chiang Mai Photo Hunt](https://scratch.mit.edu/projects/734753007) เมื่อเข้าไปที่เกมแล้วจะโผล่ไปที่หน้าHome ของเกมดังนี้
 
 ![ดีไซน์ที่ไม่มีชื่อ](https://user-images.githubusercontent.com/110962997/192284678-61268092-9883-4604-b975-dc7440c293d0.png)
 
