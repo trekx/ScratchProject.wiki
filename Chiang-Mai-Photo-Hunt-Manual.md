@@ -6,13 +6,13 @@ Chiang Mai Photo Hunt เป็นเกมจับผิดภาพที่�
 
 ## How to play?
 `อธิบายหน้าต่างเกม+ไอคอน`
-เมื่อเข้าไปที่เกมแล้วจะโผล่ไปที่หน้าHome ของเกมดังนี้
+จะเล่นเกมให้กดเข้าลิ้งค์นี้[game scratch](https://scratch.mit.edu/projects/734753007)เมื่อเข้าไปที่เกมแล้วจะโผล่ไปที่หน้าHome ของเกมดังนี้
 
 ![ดีไซน์ที่ไม่มีชื่อ](https://user-images.githubusercontent.com/110962997/192284678-61268092-9883-4604-b975-dc7440c293d0.png)
 
 
 
-ในหน้านี้จะประกอบด้วย 3 ไอคอนได้แก่
+**ICON**
  * Result
 
 ![A8A6BEE5-B83B-486B-A40B-7277DCF98C74](https://user-images.githubusercontent.com/110962997/192284872-abb9e014-603a-4240-a397-db948211c220.jpeg)
@@ -21,13 +21,14 @@ Chiang Mai Photo Hunt เป็นเกมจับผิดภาพที่�
 
  * Start
 
-![91461307-FEAC-4126-A728-5116C168115E](https://user-images.githubusercontent.com/110962997/192286444-63ce1a0a-3347-471e-86ac-d8af6bfecb7e.jpeg)
+![90359801-8E2A-4ABA-9B35-60C9E741D928](https://user-images.githubusercontent.com/110962997/192485607-20ff19a5-3820-4f12-baa8-54e6b8c322c9.png)
+
 
 `เขียนอธิบายปุ่ม`
 
  * How to play(แบบคร่าวๆ)
 
-![0B8A7A04-D9B3-4F99-8AA3-6FC6A14469F4](https://user-images.githubusercontent.com/110962997/192286451-06d03f5d-6870-49a7-858d-e95b4fcf1b21.jpeg)
+![AEC76375-6FB1-4974-AC11-E28469D33897](https://user-images.githubusercontent.com/110962997/192486693-af87fb8b-a1af-470a-bdce-80403bf7ef02.png)
 
 `เขียนอธิบายปุ่ม`
 
@@ -42,5 +43,12 @@ Chiang Mai Photo Hunt เป็นเกมจับผิดภาพที่�
 เริ่มเกม
 
 ![ดีไซน์ที่ไม่มีชื่อ (2)](https://user-images.githubusercontent.com/110962997/192295314-e3b361c0-41c2-401c-9fef-4a23f77ca17c.png)
+![ดีไซน์ที่ไม่มีชื่อ (3)](https://user-images.githubusercontent.com/110962997/192478277-9a0c66f4-762d-4613-850a-ea0fca085db0.png)
 
-_เดี๋ยวมาทำต่อช่วยเขียนได้นะ_
+**ICON**
+
+![ลูกศรL (2)](https://user-images.githubusercontent.com/110962997/192488713-3da723e4-71c5-442f-97e6-406245765e8b.png)
+![ลูกศรR (2)](https://user-images.githubusercontent.com/110962997/192488709-943506a6-3b33-4039-8e22-932f776d8dbb.png)
+
+***
+![ดีไซน์ที่ไม่มีชื่อ (4)](https://user-images.githubusercontent.com/110962997/192489542-2b72b430-58f8-4124-8c63-a796f857a880.png)
