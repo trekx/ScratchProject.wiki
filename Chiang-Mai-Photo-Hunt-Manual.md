@@ -52,3 +52,5 @@ Chiang Mai Photo Hunt เป็นเกมจับผิดภาพที่�
 
 ***
 ![ดีไซน์ที่ไม่มีชื่อ (4)](https://user-images.githubusercontent.com/110962997/192489542-2b72b430-58f8-4124-8c63-a796f857a880.png)
+
+## MEMBERS
