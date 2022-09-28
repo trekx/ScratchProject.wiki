@@ -76,3 +76,6 @@ _เมื่อเข้าไปดูผลลัพธ์เวลาที�
 ***
 
 ## MEMBERS
+
+![Green Modern Photo-centric Student Part-Time Babysitter Video Resume Talking Presentation](https://user-images.githubusercontent.com/110969716/192690247-e07578c4-e54e-4599-a7d3-ea5ab5162dda.png)
+
